@@ -4,7 +4,6 @@ const chai = require('chai');
 const expect = chai.expect;
 const os = require('os');
 const { test } = require('mocha');
-chai.use(require('chai-string'));
 
 // environment variables
 const username = process.env.KERBEROS_USERNAME || 'administrator';
@@ -87,7 +86,7 @@ describe('Kerberos', function () {
     // validate the headers exist and contain a www-authenticate message
     const responseAuthHeader = authenticatedResponse.headers.get('www-authenticate');
     expect(responseAuthHeader).to.exist;
-    expect(responseAuthHeader).to.startWith('Negotiate');
+    expect(responseAuthHeader).to.match(/^Negotiate/);
 
     // verify the return Kerberos token
     const tokenParts = responseAuthHeader.split(' ');

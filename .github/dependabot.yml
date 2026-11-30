@@ -14,15 +14,9 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
-      # sinon-chai 4.x+ supports chai 5.x+.
-      - dependency-name: "sinon-chai"
-        versions: [">=4.0.0"]
-      # chalk is esmodule only.
+      # chalk 6+ requires Node 22, we still support Node 20.
       - dependency-name: "chalk"
-        versions: [">=5.0.0"]
+        versions: [">=6.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
       # node-gyp 13+ drops Node 20, so we must keep to 12.x

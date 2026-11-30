@@ -1,7 +1,7 @@
 //@ts-check
 'use strict';
 const mocha = require('mocha');
-const chalk = require('chalk');
+const chalk = require('chalk').default;
 
 chalk.level = 3;
 
