@@ -19,6 +19,9 @@ updates:
         versions: [">=6.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
+      # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7814, NODE-7815).
+      - dependency-name: "eslint"
+        versions: [">=10.0.0"]
       # node-gyp 13+ drops Node 20, so we must keep to 12.x
       - dependency-name: "node-gyp"
         versions: [">=13.0.0"]
