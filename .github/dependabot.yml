@@ -14,7 +14,7 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chalk 6+ requires Node 22, we still support Node 20.
+      # chalk 6+ requires Node 22 (NODE-7706).
       - dependency-name: "chalk"
         versions: [">=6.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
@@ -22,7 +22,7 @@ updates:
       # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7814, NODE-7815).
       - dependency-name: "eslint"
         versions: [">=10.0.0"]
-      # node-gyp 13+ drops Node 20, so we must keep to 12.x
+      # node-gyp 13+ drops Node 20 (NODE-7706).
       - dependency-name: "node-gyp"
         versions: [">=13.0.0"]
       - dependency-name: "prebuild"
