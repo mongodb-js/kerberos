@@ -25,6 +25,7 @@ updates:
       # node-gyp 13+ drops Node 20 (NODE-7706).
       - dependency-name: "node-gyp"
         versions: [">=13.0.0"]
+      # NODE-7679: the prebuild tooling is reworked when binaries move to per-platform npm packages.
       - dependency-name: "prebuild"
       
     groups:
