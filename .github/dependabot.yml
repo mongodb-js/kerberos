@@ -14,20 +14,18 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
-      # sinon-chai 4.x+ supports chai 5.x+.
-      - dependency-name: "sinon-chai"
-        versions: [">=4.0.0"]
-      # chalk is esmodule only.
+      # chalk 6+ requires Node 22 (NODE-7706).
       - dependency-name: "chalk"
-        versions: [">=5.0.0"]
+        versions: [">=6.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
-      # node-gyp 13+ drops Node 20, so we must keep to 12.x
+      # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7814, NODE-7815).
+      - dependency-name: "eslint"
+        versions: [">=10.0.0"]
+      # node-gyp 13+ drops Node 20 (NODE-7706).
       - dependency-name: "node-gyp"
         versions: [">=13.0.0"]
+      # NODE-7679: the prebuild tooling is reworked when binaries move to per-platform npm packages.
       - dependency-name: "prebuild"
       
     groups:
