@@ -2,8 +2,8 @@ FROM redhat/ubi8 AS build
 
 # Possible values: s390x, arm64, x64
 ARG NODE_ARCH
-ADD https://nodejs.org/dist/v20.19.0/node-v20.19.0-linux-${NODE_ARCH}.tar.gz /
-RUN mkdir -p /nodejs && tar -xzf /node-v20.19.0-linux-${NODE_ARCH}.tar.gz --strip-components=1 -C /nodejs
+ADD https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-${NODE_ARCH}.tar.gz /
+RUN mkdir -p /nodejs && tar -xzf /node-v22.24.0-linux-${NODE_ARCH}.tar.gz --strip-components=1 -C /nodejs
 ENV PATH=$PATH:/nodejs/bin
 
 WORKDIR /kerberos
