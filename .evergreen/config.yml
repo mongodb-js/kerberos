@@ -127,7 +127,7 @@ buildvariants:
       has_packages: true
       packager_distro: ubuntu2204
       packager_arch: x86_64
-      NODE_LTS_VERSION: "22"
+      NODE_LTS_VERSION: "22.24.0"
     tasks:
       - run-tests-ubuntu
       - run-tests-ubuntu-rtld
@@ -142,6 +142,17 @@ buildvariants:
     tasks:
       - run-tests-ubuntu
       - run-tests-ubuntu-rtld
+  - name: ubuntu2204-x64-node-latest
+    display_name: 'Ubuntu 22.04 x64 - Node latest'
+    run_on: ubuntu2204-small
+    expansions:
+      has_packages: true
+      packager_distro: ubuntu2204
+      packager_arch: x86_64
+      NODE_LTS_VERSION: "latest"
+    tasks:
+      - run-tests-ubuntu
+      - run-tests-ubuntu-rtld
   - name: ubuntu2204-arm64-node-22
     display_name: 'Ubuntu 22.04 arm64 - Node 22'
     run_on: ubuntu2204-arm64-small
@@ -149,7 +160,7 @@ buildvariants:
       has_packages: true
       packager_distro: ubuntu2204
       packager_arch: arm64
-      NODE_LTS_VERSION: "22"
+      NODE_LTS_VERSION: "22.24.0"
     tasks:
       - run-tests-ubuntu
       - run-tests-ubuntu-rtld
@@ -161,6 +172,17 @@ buildvariants:
       packager_distro: ubuntu2204
       packager_arch: arm64
       NODE_LTS_VERSION: "24"
+    tasks:
+      - run-tests-ubuntu
+      - run-tests-ubuntu-rtld
+  - name: ubuntu2204-arm64-node-latest
+    display_name: 'Ubuntu 22.04 arm64 - Node latest'
+    run_on: ubuntu2204-arm64-small
+    expansions:
+      has_packages: true
+      packager_distro: ubuntu2204
+      packager_arch: arm64
+      NODE_LTS_VERSION: "latest"
     tasks:
       - run-tests-ubuntu
       - run-tests-ubuntu-rtld
