@@ -65,7 +65,7 @@
     "prebuild": "prebuild --runtime napi --strip --verbose --all"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.24.0"
   },
   "binary": {
     "napi_versions": [
