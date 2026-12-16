@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0-alpha](https://github.com/mongodb-js/kerberos/compare/v7.1.0...v8.0.0-alpha) (2026-12-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* **NODE-7711:** require Node.js 22.24.0 or later ([#385](https://github.com/mongodb-js/kerberos/issues/385))
+
+### Features
+
+* **NODE-7711:** require Node.js 22.24.0 or later ([#385](https://github.com/mongodb-js/kerberos/issues/385)) ([cab5870](https://github.com/mongodb-js/kerberos/commit/cab58707dc9158124fc390f5cff4f91507f89d65))
+
 ## [7.1.0](https://github.com/mongodb-js/kerberos/compare/v7.0.0...v7.1.0) (2026-11-30)
 
 
