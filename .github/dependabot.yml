@@ -9,10 +9,18 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "monthly"
+    commit-message:
+      prefix: "chore" # Prefix PR with chore(...)
+      include: "scope" # Prefix the PR with chore(deps)
   - package-ecosystem: "npm" # See documentation for possible values
-    directory: "/" # Location of package manifests
+    directories: # Location of package manifests
+      - "/"
+      - "/test/bundling/webpack"
     schedule:
-      interval: "monthly"
+      interval: "quarterly"
+    commit-message:
+      prefix: "chore" # Prefix PR with chore(...)
+      include: "scope" # Prefix the PR with chore(deps) or chore(deps-dev)
     ignore:
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
@@ -21,7 +29,7 @@ updates:
         versions: [">=10.0.0"]
       # NODE-7679: the prebuild tooling is reworked when binaries move to per-platform npm packages.
       - dependency-name: "prebuild"
-      
+
     groups:
       prod-dependencies:
         dependency-type: "production"
