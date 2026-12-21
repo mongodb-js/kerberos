@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0](https://github.com/mongodb-js/kerberos/compare/v8.0.0-alpha...v8.0.0) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* prepare for 8.0 release ([#394](https://github.com/mongodb-js/kerberos/issues/394)) ([7488325](https://github.com/mongodb-js/kerberos/commit/7488325f824ab728baf0aa9e60d80b523840356e))
+
 ## [8.0.0-alpha](https://github.com/mongodb-js/kerberos/compare/v7.1.0...v8.0.0-alpha) (2026-12-16)
 
 
